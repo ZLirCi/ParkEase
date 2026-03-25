@@ -1,2 +1,3 @@
-# ParkEase
-ParkEase is an interactive parking map that combines live data, P+R locations, and OpenStreetMap to show real-time availability and city-wide parking load. It helps reduce search time, traffic congestion, and CO₂ emissions, and can scale to other cities with open data.
+ParkEase
+
+ParkEase is a digital solution for urban parking optimization. It provides an interactive map that combines live parking data, Park & Ride locations, and OpenStreetMap information to show real-time availability and overall city parking load. The system helps drivers save time, reduces traffic congestion and CO₂ emissions, and improves the efficiency and transparency of urban mobility. Initially demonstrated with Münster, the project can be scaled to other cities with available open data and further developed with features such as occupancy prediction, route planning, public transport integration, and a mobile application.
